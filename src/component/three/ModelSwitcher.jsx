@@ -3,8 +3,9 @@ import {PresentationControls} from "@react-three/drei";
 import gsap from 'gsap';
 
 import {useGSAP} from "@gsap/react";
-import { Model16 } from "../models/macbook16.jsx";
-import { Model14 } from "../models/mackbook14.jsx";
+import { Model16 } from "../models/Macbook16.jsx";
+import { Model14 } from "../models/Mackbook14.jsx";
+
 const ANIMATION_DURATION = 1;
 const OFFSET_DISTANCE = 5;
 
